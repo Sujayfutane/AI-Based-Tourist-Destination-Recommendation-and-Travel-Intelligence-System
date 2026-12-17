@@ -1,0 +1,46 @@
+destination_id,main_arrival_access,local_transport_modes,public_transport_quality,connectivity_cost_level,data_note
+D001,Railway station,Taxi,Moderate,High,General planning indicator; verify routes and schedules
+D002,Railway station,Metro,Limited,High,General planning indicator; verify routes and schedules
+D003,Airport,Train,Limited,Moderate,General planning indicator; verify routes and schedules
+D004,Railway station,Rental car,Limited,Moderate,General planning indicator; verify routes and schedules
+D005,Airport,Taxi,Moderate,Low,General planning indicator; verify routes and schedules
+D006,Railway station,Train,Excellent,Moderate,General planning indicator; verify routes and schedules
+D007,Airport and railway station,Bus,Moderate,High,General planning indicator; verify routes and schedules
+D008,Airport,Train,Good,Moderate,General planning indicator; verify routes and schedules
+D009,Railway station,Metro,Excellent,Moderate,General planning indicator; verify routes and schedules
+D010,Airport and railway station,Metro,Limited,Low,General planning indicator; verify routes and schedules
+D011,Railway station,Taxi,Good,Low,General planning indicator; verify routes and schedules
+D012,Airport and railway station,Bus,Limited,Moderate,General planning indicator; verify routes and schedules
+D013,Railway station,Bus,Moderate,High,General planning indicator; verify routes and schedules
+D014,Airport and railway station,Rental car,Excellent,Moderate,General planning indicator; verify routes and schedules
+D015,Railway station,Rental car,Limited,High,General planning indicator; verify routes and schedules
+D016,Airport,Bus,Moderate,High,General planning indicator; verify routes and schedules
+D017,Railway station,Metro,Excellent,High,General planning indicator; verify routes and schedules
+D018,Railway station,Taxi,Limited,Low,General planning indicator; verify routes and schedules
+D019,Airport and railway station,Bus,Limited,High,General planning indicator; verify routes and schedules
+D020,Railway station,Bus,Excellent,Low,General planning indicator; verify routes and schedules
+D021,Airport and railway station,Bus,Good,Moderate,General planning indicator; verify routes and schedules
+D022,Airport and railway station,Rental car,Moderate,High,General planning indicator; verify routes and schedules
+D023,Railway station,Taxi,Excellent,Low,General planning indicator; verify routes and schedules
+D024,Railway station,Metro,Good,Moderate,General planning indicator; verify routes and schedules
+D025,Railway station,Ferry,Limited,High,General planning indicator; verify routes and schedules
+D026,Airport,Taxi,Moderate,Moderate,General planning indicator; verify routes and schedules
+D027,Railway station,Taxi,Good,Moderate,General planning indicator; verify routes and schedules
+D028,Airport,Train,Excellent,High,General planning indicator; verify routes and schedules
+D029,Airport and railway station,Train,Good,High,General planning indicator; verify routes and schedules
+D030,Railway station,Taxi,Excellent,Low,General planning indicator; verify routes and schedules
+D031,Airport,Bus,Moderate,Moderate,General planning indicator; verify routes and schedules
+D032,Airport and railway station,Train,Limited,Moderate,General planning indicator; verify routes and schedules
+D033,Railway station,Ferry,Good,Low,General planning indicator; verify routes and schedules
+D034,Railway station,Train,Good,High,General planning indicator; verify routes and schedules
+D035,Airport and railway station,Taxi,Good,Moderate,General planning indicator; verify routes and schedules
+D036,Airport and railway station,Bus,Limited,Moderate,General planning indicator; verify routes and schedules
+D037,Airport and railway station,Ferry,Limited,High,General planning indicator; verify routes and schedules
+D038,Airport,Train,Excellent,Low,General planning indicator; verify routes and schedules
+D039,Airport,Ferry,Moderate,High,General planning indicator; verify routes and schedules
+D040,Airport,Bus,Moderate,High,General planning indicator; verify routes and schedules
+D041,Airport and railway station,Metro,Good,Low,General planning indicator; verify routes and schedules
+D042,Airport and railway station,Metro,Limited,Low,General planning indicator; verify routes and schedules
+D043,Airport,Rental car,Good,Moderate,General planning indicator; verify routes and schedules
+D044,Railway station,Bus,Moderate,Moderate,General planning indicator; verify routes and schedules
+D045,Airport,Taxi,Excellent,Low,General planning indicator; verify routes and schedules

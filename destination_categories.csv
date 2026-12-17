@@ -1,0 +1,46 @@
+destination_id,destination_name,primary_category,secondary_categories,recommended_traveller_type,ideal_trip_type,popularity_level
+D001,Taj Mahal,Historical,Heritage;Photography;Culture,Culture Enthusiasts,Heritage Tourism,High
+D002,Jaipur,Cultural,Heritage;Shopping;Food,Families,Cultural Tourism,High
+D003,Varanasi,Spiritual,Heritage;Religion;Culture,Pilgrims,Spiritual Tourism,High
+D004,Goa,Beach,Water Sports;Nightlife;Adventure,Couples,Beach Holiday,High
+D005,Manali,Hill Station,Nature;Adventure;Trekking,Adventure Seekers,Adventure Holiday,High
+D006,Shimla,Hill Station,Nature;Heritage;Shopping,Families,Family Holiday,High
+D007,Leh-Ladakh,Adventure,Mountains;Trekking;Nature,Adventure Seekers,Adventure Tourism,High
+D008,Srinagar,Nature,Lakes;Mountains;Culture,Couples,Nature Holiday,High
+D009,Udaipur,Cultural,Heritage;Lakes;Photography,Couples,Romantic Holiday,High
+D010,Jaisalmer,Desert,Culture;Adventure;Heritage,Adventure Seekers,Desert Safari,High
+D011,Rishikesh,Adventure,Rafting;Yoga;Nature,Adventure Seekers,Adventure Holiday,High
+D012,Munnar,Nature,Tea Gardens;Mountains;Photography,Nature Lovers,Nature Holiday,High
+D013,Alleppey,Backwaters,Houseboats;Nature;Culture,Couples,Leisure Holiday,High
+D014,Kochi,Cultural,Heritage;Food;Art,Culture Enthusiasts,Cultural Tourism,Medium
+D015,Ooty,Hill Station,Nature;Gardens;Scenic Views,Families,Family Holiday,High
+D016,Kodaikanal,Hill Station,Lakes;Nature;Trekking,Couples,Nature Holiday,Medium
+D017,Hampi,Historical,Ruins;Temples;Heritage,History Lovers,Heritage Tourism,High
+D018,Mysuru,Cultural,Palaces;Heritage;Food,Families,Cultural Tourism,High
+D019,Coorg,Nature,Coffee Plantations;Waterfalls;Trekking,Nature Lovers,Nature Holiday,High
+D020,Mumbai,Urban,Shopping;Food;Entertainment,Solo Travellers,City Break,High
+D021,Pune,Urban,Heritage;Food;Nature,Young Travellers,City Break,Medium
+D022,Ajanta Caves,Historical,Art;Heritage;Architecture,History Lovers,Heritage Tourism,High
+D023,Kaziranga,Wildlife,Safari;Nature;Photography,Wildlife Enthusiasts,Nature Tourism,High
+D024,Darjeeling,Hill Station,Tea Gardens;Mountains;Heritage,Families,Nature Holiday,High
+D025,Sundarbans,Wildlife,Mangroves;Boating;Nature,Wildlife Enthusiasts,Nature Tourism,Medium
+D026,Amritsar,Spiritual,Heritage;Food;Culture,Pilgrims,Spiritual Tourism,High
+D027,Ranthambore,Wildlife,Tiger Safari;Nature;Photography,Wildlife Enthusiasts,Wildlife Tourism,High
+D028,Andaman Islands,Island,Beaches;Scuba;Water Sports,Couples,Beach Holiday,High
+D029,Mahabalipuram,Historical,Temples;Beach;Architecture,History Lovers,Heritage Tourism,Medium
+D030,Puducherry,Coastal,Beaches;Cafes;Architecture,Couples,Leisure Holiday,Medium
+D031,Paris,Cultural,Art;Fashion;Heritage,Couples,Cultural Tourism,High
+D032,Tokyo,Urban,Technology;Food;Culture,Solo Travellers,City Break,High
+D033,Bali,Beach,Temples;Water Sports;Nature,Couples,Beach Holiday,High
+D034,Dubai,Urban,Shopping;Desert Safari;Luxury,Families,Luxury Holiday,High
+D035,Singapore,Urban,Entertainment;Shopping;Nature,Families,City Break,High
+D036,London,Cultural,Heritage;Museums;Entertainment,Culture Enthusiasts,Cultural Tourism,High
+D037,Rome,Historical,Architecture;Heritage;Food,History Lovers,Heritage Tourism,High
+D038,New York City,Urban,Shopping;Entertainment;Culture,Solo Travellers,City Break,High
+D039,Istanbul,Cultural,Heritage;Markets;Food,Culture Enthusiasts,Cultural Tourism,High
+D040,Bangkok,Urban,Food;Shopping;Nightlife,Young Travellers,City Break,High
+D041,Kathmandu,Cultural,Temples;Mountains;Heritage,Adventure Seekers,Cultural Tourism,High
+D042,Cape Town,Nature,Mountains;Beaches;Wildlife,Nature Lovers,Nature Holiday,High
+D043,Sydney,Coastal,Beaches;Harbour;Entertainment,Families,Beach Holiday,High
+D044,Barcelona,Coastal,Architecture;Beaches;Food,Couples,Cultural Tourism,High
+D045,Zurich,Nature,Mountains;Lakes;Scenic Views,Couples,Nature Holiday,High

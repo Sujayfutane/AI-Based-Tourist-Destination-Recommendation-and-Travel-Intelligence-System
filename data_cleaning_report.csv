@@ -1,0 +1,11 @@
+File Name,Original Rows,Final Rows,Original Columns,Final Columns,Original Missing Values,Duplicates Removed,Remaining Missing Values,Status
+accommodation_estimates.csv,135,135,7,7,0,0,0,SUCCESS
+activities.csv,50,50,7,7,0,0,0,SUCCESS
+attractions.csv,135,135,9,9,0,0,0,SUCCESS
+destination_categories.csv,45,45,7,7,0,0,0,SUCCESS
+destination_comparison_scores.csv,45,45,14,14,0,0,0,SUCCESS
+destinations.csv,86,86,21,21,0,0,0,SUCCESS
+monthly_weather.csv,540,540,6,6,0,0,0,SUCCESS
+sample_reviews_synthetic.csv,600,600,9,9,0,0,0,SUCCESS
+transport_access.csv,45,45,6,6,0,0,0,SUCCESS
+travel_costs.csv,45,45,10,10,0,0,0,SUCCESS

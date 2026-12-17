@@ -1,0 +1,601 @@
+review_id,destination_id,reviewer_alias,traveler_type,review_topic,rating_1_5,sentiment_label,travel_month,data_note
+R0001,D045,TRV61737,Couple,Transport,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0002,D040,TRV93014,Friends,Attractions,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0003,D008,TRV86170,Solo,Food,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0004,D037,TRV16049,Family,Accessibility,3.7,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0005,D010,TRV45497,Family,Attractions,3.5,Mixed,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0006,D011,TRV72068,Couple,Accessibility,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0007,D026,TRV32138,Family,Hospitality,3.9,Mixed,May,Synthetic review metadata for model development; not real visitor feedback
+R0008,D041,TRV76518,Family,Food,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0009,D014,TRV65284,Couple,Food,3.8,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0010,D022,TRV30389,Family,Attractions,4.3,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0011,D036,TRV83604,Solo,Transport,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0012,D037,TRV34575,Solo,Attractions,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0013,D030,TRV35677,Couple,Cleanliness,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0014,D031,TRV53736,Family,Cleanliness,4.7,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0015,D018,TRV44317,Couple,Accessibility,4.3,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0016,D040,TRV82099,Business,Value for money,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0017,D043,TRV45396,Business,Crowd levels,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0018,D024,TRV75747,Business,Value for money,4.3,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0019,D001,TRV52156,Couple,Cleanliness,4.7,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0020,D008,TRV82099,Business,Attractions,4.8,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0021,D014,TRV32470,Solo,Hospitality,4.3,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0022,D011,TRV57334,Business,Food,4.4,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0023,D020,TRV60083,Business,Hospitality,4.5,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0024,D016,TRV48555,Solo,Transport,4.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0025,D038,TRV80623,Solo,Food,4.7,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0026,D041,TRV73679,Couple,Cleanliness,4.6,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0027,D002,TRV40068,Family,Food,4.3,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0028,D009,TRV33120,Friends,Attractions,4.8,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0029,D045,TRV18379,Family,Cleanliness,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0030,D035,TRV52644,Friends,Cleanliness,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0031,D035,TRV26799,Business,Attractions,3.5,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0032,D011,TRV57927,Business,Attractions,3.2,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0033,D026,TRV89386,Business,Hospitality,4.3,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0034,D032,TRV61037,Family,Food,4.9,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0035,D034,TRV92718,Family,Transport,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0036,D004,TRV55500,Family,Attractions,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0037,D003,TRV85699,Couple,Cleanliness,2.6,Negative,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0038,D036,TRV23876,Solo,Cleanliness,4.7,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0039,D028,TRV41924,Family,Value for money,4.3,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0040,D012,TRV52825,Solo,Hospitality,4.6,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0041,D005,TRV67400,Couple,Cleanliness,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0042,D032,TRV74211,Family,Value for money,4.2,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0043,D021,TRV44686,Friends,Attractions,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0044,D034,TRV82728,Business,Attractions,4.0,Mixed,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0045,D024,TRV66408,Family,Crowd levels,4.1,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0046,D035,TRV10865,Family,Value for money,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0047,D021,TRV63626,Couple,Cleanliness,4.1,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0048,D015,TRV81754,Solo,Accessibility,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0049,D001,TRV14046,Family,Attractions,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0050,D002,TRV56922,Couple,Hospitality,3.5,Mixed,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0051,D012,TRV49113,Friends,Transport,4.9,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0052,D031,TRV89066,Business,Accessibility,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0053,D042,TRV76515,Couple,Cleanliness,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0054,D037,TRV21642,Couple,Hospitality,3.5,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0055,D025,TRV51651,Friends,Crowd levels,4.9,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0056,D029,TRV54483,Couple,Value for money,4.5,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0057,D028,TRV14109,Couple,Food,4.1,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0058,D020,TRV78258,Couple,Transport,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0059,D040,TRV30929,Solo,Hospitality,4.9,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0060,D017,TRV34951,Family,Transport,4.6,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0061,D019,TRV38874,Couple,Accessibility,4.2,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0062,D030,TRV27983,Friends,Attractions,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0063,D045,TRV47298,Couple,Transport,4.5,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0064,D005,TRV85141,Solo,Hospitality,4.3,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0065,D030,TRV60123,Couple,Attractions,4.1,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0066,D028,TRV11515,Solo,Food,3.2,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0067,D042,TRV20663,Solo,Transport,4.2,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0068,D019,TRV58335,Solo,Attractions,4.0,Mixed,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0069,D009,TRV18420,Couple,Transport,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0070,D025,TRV46843,Solo,Food,3.3,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0071,D018,TRV19747,Solo,Cleanliness,4.3,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0072,D045,TRV68090,Friends,Value for money,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0073,D033,TRV17959,Family,Cleanliness,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0074,D029,TRV21193,Couple,Food,4.9,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0075,D014,TRV23430,Family,Food,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0076,D030,TRV63364,Solo,Food,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0077,D018,TRV61102,Business,Cleanliness,3.6,Mixed,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0078,D025,TRV20633,Family,Transport,4.8,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0079,D038,TRV31970,Business,Attractions,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0080,D032,TRV59918,Solo,Hospitality,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0081,D006,TRV70672,Solo,Value for money,3.8,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0082,D031,TRV52745,Couple,Transport,4.2,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0083,D024,TRV63485,Business,Value for money,4.7,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0084,D040,TRV80839,Family,Crowd levels,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0085,D033,TRV17729,Friends,Attractions,3.5,Mixed,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0086,D045,TRV21776,Business,Accessibility,3.8,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0087,D030,TRV35523,Solo,Transport,4.9,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0088,D036,TRV68463,Business,Accessibility,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0089,D005,TRV79901,Family,Accessibility,4.6,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0090,D024,TRV71963,Solo,Value for money,3.9,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0091,D015,TRV32314,Solo,Hospitality,4.0,Mixed,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0092,D044,TRV76889,Family,Attractions,3.7,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0093,D042,TRV58864,Business,Transport,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0094,D026,TRV32978,Family,Cleanliness,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0095,D012,TRV21536,Business,Value for money,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0096,D037,TRV71203,Friends,Cleanliness,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0097,D028,TRV88758,Business,Transport,2.9,Negative,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0098,D005,TRV27329,Solo,Crowd levels,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0099,D023,TRV15463,Business,Cleanliness,4.1,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0100,D028,TRV93524,Business,Cleanliness,4.0,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0101,D042,TRV59405,Solo,Food,4.8,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0102,D030,TRV86892,Business,Hospitality,4.2,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0103,D028,TRV84629,Family,Cleanliness,3.9,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0104,D034,TRV45699,Friends,Crowd levels,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0105,D025,TRV19967,Friends,Hospitality,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0106,D014,TRV53966,Friends,Food,4.1,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0107,D024,TRV35074,Friends,Accessibility,4.9,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0108,D005,TRV49219,Couple,Food,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0109,D016,TRV76809,Solo,Value for money,3.1,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0110,D015,TRV45053,Couple,Hospitality,4.5,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0111,D001,TRV64216,Family,Hospitality,4.8,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0112,D003,TRV44444,Couple,Cleanliness,4.5,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0113,D006,TRV73548,Business,Attractions,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0114,D009,TRV90810,Couple,Cleanliness,4.6,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0115,D031,TRV78824,Couple,Crowd levels,4.9,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0116,D044,TRV38314,Friends,Crowd levels,4.0,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0117,D036,TRV32380,Family,Attractions,4.6,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0118,D030,TRV64663,Friends,Hospitality,4.9,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0119,D021,TRV65560,Business,Cleanliness,4.7,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0120,D013,TRV82211,Family,Cleanliness,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0121,D008,TRV89451,Solo,Food,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0122,D019,TRV22864,Friends,Attractions,3.5,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0123,D015,TRV11463,Solo,Hospitality,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0124,D033,TRV11027,Business,Crowd levels,3.7,Mixed,May,Synthetic review metadata for model development; not real visitor feedback
+R0125,D001,TRV64985,Friends,Transport,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0126,D010,TRV32472,Friends,Transport,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0127,D037,TRV78485,Business,Cleanliness,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0128,D021,TRV81955,Business,Food,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0129,D008,TRV92444,Couple,Accessibility,3.3,Mixed,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0130,D021,TRV33851,Solo,Transport,4.9,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0131,D028,TRV33191,Business,Accessibility,4.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0132,D009,TRV73552,Friends,Transport,4.1,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0133,D003,TRV70841,Friends,Crowd levels,3.7,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0134,D009,TRV35322,Couple,Crowd levels,4.9,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0135,D017,TRV74003,Solo,Food,4.6,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0136,D029,TRV78618,Friends,Hospitality,4.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0137,D045,TRV34554,Business,Transport,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0138,D015,TRV15624,Solo,Crowd levels,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0139,D013,TRV58755,Friends,Crowd levels,4.7,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0140,D043,TRV31059,Business,Value for money,4.4,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0141,D032,TRV13866,Family,Hospitality,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0142,D038,TRV16413,Friends,Attractions,4.7,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0143,D001,TRV37300,Family,Accessibility,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0144,D003,TRV46521,Friends,Attractions,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0145,D004,TRV74053,Couple,Cleanliness,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0146,D001,TRV37069,Couple,Hospitality,3.7,Mixed,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0147,D018,TRV26752,Solo,Attractions,3.6,Mixed,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0148,D003,TRV51922,Couple,Hospitality,4.2,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0149,D006,TRV96792,Solo,Crowd levels,4.5,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0150,D028,TRV30853,Solo,Attractions,4.0,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0151,D025,TRV16897,Couple,Accessibility,3.6,Mixed,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0152,D031,TRV60326,Business,Food,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0153,D016,TRV13616,Friends,Transport,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0154,D001,TRV66246,Business,Hospitality,4.8,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0155,D037,TRV54235,Solo,Attractions,4.2,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0156,D004,TRV23143,Business,Cleanliness,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0157,D026,TRV35948,Friends,Attractions,4.1,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0158,D025,TRV29461,Friends,Hospitality,3.5,Mixed,May,Synthetic review metadata for model development; not real visitor feedback
+R0159,D012,TRV59950,Family,Cleanliness,4.9,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0160,D042,TRV37873,Business,Hospitality,4.6,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0161,D034,TRV68444,Business,Food,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0162,D001,TRV29034,Solo,Accessibility,4.4,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0163,D029,TRV41652,Business,Hospitality,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0164,D027,TRV86716,Friends,Transport,4.4,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0165,D028,TRV11169,Solo,Transport,4.6,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0166,D013,TRV13033,Friends,Transport,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0167,D009,TRV22510,Business,Crowd levels,4.8,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0168,D009,TRV41148,Family,Cleanliness,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0169,D011,TRV20090,Couple,Attractions,4.2,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0170,D008,TRV50366,Business,Cleanliness,4.6,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0171,D011,TRV41968,Friends,Accessibility,4.0,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0172,D026,TRV80801,Couple,Cleanliness,4.1,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0173,D040,TRV60059,Couple,Hospitality,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0174,D040,TRV20956,Business,Value for money,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0175,D019,TRV34382,Friends,Attractions,4.7,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0176,D037,TRV82884,Couple,Transport,3.7,Mixed,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0177,D009,TRV13867,Solo,Crowd levels,3.7,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0178,D004,TRV85610,Couple,Attractions,4.5,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0179,D023,TRV26989,Couple,Accessibility,4.7,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0180,D007,TRV38138,Family,Cleanliness,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0181,D032,TRV73892,Family,Hospitality,4.3,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0182,D022,TRV22787,Couple,Accessibility,4.5,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0183,D029,TRV69816,Solo,Transport,4.9,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0184,D005,TRV85461,Friends,Attractions,4.1,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0185,D007,TRV47894,Solo,Food,3.6,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0186,D016,TRV75585,Family,Value for money,3.6,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0187,D011,TRV53827,Couple,Hospitality,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0188,D023,TRV21905,Solo,Cleanliness,3.4,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0189,D022,TRV38725,Business,Accessibility,4.7,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0190,D033,TRV92998,Solo,Cleanliness,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0191,D022,TRV63965,Solo,Accessibility,4.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0192,D043,TRV80738,Friends,Food,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0193,D022,TRV15757,Business,Attractions,4.0,Mixed,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0194,D004,TRV39408,Solo,Accessibility,4.9,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0195,D036,TRV73690,Family,Value for money,4.2,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0196,D039,TRV18322,Business,Accessibility,4.7,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0197,D027,TRV30073,Family,Transport,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0198,D002,TRV50557,Couple,Cleanliness,4.2,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0199,D016,TRV57219,Business,Transport,4.6,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0200,D024,TRV76757,Business,Transport,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0201,D009,TRV19315,Family,Crowd levels,4.6,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0202,D036,TRV89425,Friends,Transport,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0203,D041,TRV12958,Business,Attractions,3.4,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0204,D015,TRV36960,Couple,Value for money,3.0,Mixed,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0205,D043,TRV53254,Solo,Crowd levels,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0206,D015,TRV34753,Family,Hospitality,3.9,Mixed,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0207,D006,TRV38322,Family,Crowd levels,4.1,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0208,D030,TRV43496,Family,Attractions,4.9,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0209,D024,TRV13267,Solo,Cleanliness,4.8,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0210,D023,TRV65053,Solo,Crowd levels,4.3,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0211,D024,TRV50942,Solo,Transport,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0212,D039,TRV69863,Family,Value for money,4.9,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0213,D026,TRV71671,Business,Accessibility,4.2,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0214,D020,TRV89117,Solo,Food,4.5,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0215,D011,TRV97668,Couple,Crowd levels,4.3,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0216,D042,TRV75671,Solo,Attractions,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0217,D022,TRV68316,Family,Hospitality,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0218,D024,TRV14490,Business,Hospitality,4.8,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0219,D019,TRV56430,Business,Value for money,4.3,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0220,D005,TRV99783,Solo,Value for money,4.2,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0221,D025,TRV14894,Friends,Cleanliness,4.6,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0222,D028,TRV74415,Solo,Attractions,4.2,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0223,D013,TRV87468,Couple,Crowd levels,3.7,Mixed,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0224,D019,TRV41753,Family,Crowd levels,4.4,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0225,D040,TRV89061,Family,Hospitality,4.9,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0226,D026,TRV91120,Business,Food,4.3,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0227,D034,TRV16835,Business,Transport,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0228,D015,TRV63524,Family,Transport,4.4,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0229,D035,TRV26907,Business,Transport,4.9,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0230,D040,TRV11861,Friends,Crowd levels,4.4,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0231,D012,TRV39528,Solo,Crowd levels,3.5,Mixed,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0232,D026,TRV12704,Solo,Cleanliness,4.5,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0233,D029,TRV80404,Solo,Accessibility,4.0,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0234,D001,TRV33174,Family,Food,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0235,D016,TRV10604,Friends,Hospitality,4.8,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0236,D036,TRV45035,Couple,Food,3.7,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0237,D036,TRV97007,Family,Food,4.2,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0238,D025,TRV43753,Family,Crowd levels,4.7,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0239,D037,TRV84403,Solo,Accessibility,4.4,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0240,D026,TRV40605,Friends,Attractions,4.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0241,D041,TRV60667,Solo,Crowd levels,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0242,D031,TRV81194,Couple,Value for money,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0243,D014,TRV62943,Business,Hospitality,4.2,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0244,D028,TRV61432,Business,Cleanliness,4.5,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0245,D034,TRV78246,Family,Hospitality,4.9,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0246,D019,TRV44654,Solo,Value for money,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0247,D044,TRV74635,Friends,Food,3.9,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0248,D037,TRV51768,Couple,Value for money,4.9,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0249,D028,TRV73653,Couple,Accessibility,3.4,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0250,D042,TRV92475,Friends,Hospitality,4.7,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0251,D004,TRV58901,Family,Value for money,4.8,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0252,D040,TRV63616,Couple,Hospitality,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0253,D045,TRV48908,Business,Cleanliness,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0254,D038,TRV53624,Solo,Accessibility,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0255,D002,TRV52612,Friends,Crowd levels,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0256,D036,TRV74119,Family,Hospitality,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0257,D011,TRV37322,Friends,Value for money,4.3,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0258,D040,TRV22320,Couple,Crowd levels,3.7,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0259,D019,TRV53206,Solo,Attractions,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0260,D039,TRV68206,Family,Transport,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0261,D007,TRV56729,Solo,Hospitality,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0262,D023,TRV56032,Friends,Food,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0263,D024,TRV73995,Solo,Accessibility,4.4,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0264,D009,TRV38895,Business,Hospitality,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0265,D001,TRV53461,Couple,Transport,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0266,D035,TRV30980,Couple,Accessibility,4.4,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0267,D013,TRV39008,Solo,Hospitality,4.9,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0268,D012,TRV23953,Solo,Attractions,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0269,D029,TRV81281,Family,Crowd levels,4.4,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0270,D042,TRV99303,Couple,Attractions,3.8,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0271,D034,TRV80141,Family,Hospitality,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0272,D015,TRV52268,Solo,Transport,4.7,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0273,D022,TRV99789,Couple,Food,4.9,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0274,D013,TRV10378,Family,Accessibility,4.7,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0275,D020,TRV94198,Family,Cleanliness,4.6,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0276,D012,TRV32667,Couple,Transport,3.9,Mixed,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0277,D018,TRV39475,Solo,Accessibility,3.3,Mixed,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0278,D028,TRV49677,Couple,Transport,4.3,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0279,D038,TRV38852,Family,Value for money,3.7,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0280,D013,TRV23296,Business,Food,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0281,D016,TRV60458,Couple,Crowd levels,4.4,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0282,D029,TRV28252,Solo,Hospitality,4.2,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0283,D024,TRV63896,Family,Value for money,4.8,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0284,D003,TRV16590,Couple,Transport,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0285,D023,TRV58093,Friends,Attractions,4.5,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0286,D037,TRV49487,Solo,Crowd levels,4.2,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0287,D013,TRV41503,Couple,Cleanliness,4.6,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0288,D039,TRV94855,Couple,Accessibility,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0289,D025,TRV28283,Business,Attractions,4.8,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0290,D008,TRV58206,Solo,Cleanliness,4.6,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0291,D042,TRV91750,Couple,Crowd levels,4.7,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0292,D011,TRV40568,Couple,Transport,4.8,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0293,D044,TRV44199,Business,Transport,4.7,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0294,D028,TRV13324,Couple,Accessibility,4.5,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0295,D036,TRV89047,Business,Value for money,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0296,D013,TRV15552,Friends,Attractions,4.5,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0297,D045,TRV48313,Solo,Cleanliness,3.5,Mixed,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0298,D005,TRV43326,Business,Value for money,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0299,D016,TRV44326,Couple,Value for money,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0300,D005,TRV31393,Friends,Accessibility,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0301,D013,TRV36946,Family,Attractions,4.3,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0302,D020,TRV17887,Couple,Food,4.7,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0303,D045,TRV71586,Solo,Cleanliness,4.2,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0304,D015,TRV83382,Family,Accessibility,4.6,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0305,D033,TRV88082,Business,Accessibility,4.7,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0306,D034,TRV90800,Business,Food,4.2,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0307,D019,TRV82161,Family,Food,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0308,D029,TRV70868,Business,Cleanliness,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0309,D033,TRV83774,Business,Accessibility,4.9,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0310,D012,TRV19063,Friends,Value for money,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0311,D010,TRV91620,Friends,Value for money,3.7,Mixed,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0312,D008,TRV29810,Couple,Food,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0313,D044,TRV81620,Friends,Cleanliness,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0314,D009,TRV82424,Family,Attractions,4.8,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0315,D006,TRV74531,Business,Accessibility,4.4,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0316,D014,TRV87210,Solo,Crowd levels,3.9,Mixed,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0317,D035,TRV50565,Friends,Food,4.6,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0318,D016,TRV35412,Couple,Attractions,4.6,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0319,D011,TRV24856,Family,Transport,3.1,Mixed,May,Synthetic review metadata for model development; not real visitor feedback
+R0320,D004,TRV82288,Solo,Food,4.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0321,D038,TRV56129,Couple,Crowd levels,4.2,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0322,D029,TRV43331,Business,Food,4.3,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0323,D030,TRV83602,Couple,Food,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0324,D032,TRV82815,Friends,Attractions,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0325,D030,TRV17647,Couple,Accessibility,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0326,D011,TRV71931,Business,Cleanliness,4.3,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0327,D024,TRV21509,Friends,Crowd levels,3.8,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0328,D010,TRV10839,Solo,Hospitality,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0329,D005,TRV60609,Family,Crowd levels,4.4,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0330,D036,TRV11384,Couple,Cleanliness,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0331,D013,TRV28596,Family,Cleanliness,4.1,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0332,D001,TRV50762,Friends,Hospitality,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0333,D028,TRV94210,Business,Value for money,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0334,D007,TRV29937,Solo,Crowd levels,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0335,D014,TRV45122,Solo,Transport,4.4,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0336,D031,TRV66958,Friends,Food,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0337,D005,TRV58450,Family,Crowd levels,4.2,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0338,D025,TRV21654,Couple,Hospitality,4.0,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0339,D029,TRV66191,Family,Value for money,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0340,D019,TRV35695,Couple,Attractions,3.2,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0341,D033,TRV71702,Friends,Hospitality,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0342,D013,TRV87594,Friends,Value for money,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0343,D004,TRV64730,Couple,Crowd levels,4.6,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0344,D032,TRV16592,Couple,Value for money,3.4,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0345,D023,TRV34992,Business,Food,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0346,D028,TRV44126,Business,Cleanliness,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0347,D031,TRV73561,Solo,Food,4.4,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0348,D002,TRV10725,Couple,Cleanliness,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0349,D025,TRV39170,Solo,Transport,4.6,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0350,D028,TRV22602,Couple,Hospitality,4.6,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0351,D008,TRV20036,Family,Accessibility,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0352,D019,TRV24000,Business,Cleanliness,4.3,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0353,D037,TRV47672,Family,Accessibility,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0354,D033,TRV35585,Business,Cleanliness,3.7,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0355,D027,TRV98819,Business,Accessibility,3.8,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0356,D012,TRV85855,Friends,Food,4.3,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0357,D033,TRV57084,Business,Value for money,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0358,D014,TRV88453,Solo,Value for money,4.3,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0359,D020,TRV22901,Friends,Crowd levels,4.4,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0360,D024,TRV18712,Business,Food,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0361,D024,TRV59230,Solo,Value for money,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0362,D022,TRV35516,Couple,Value for money,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0363,D009,TRV37441,Business,Value for money,4.4,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0364,D030,TRV54033,Couple,Hospitality,4.9,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0365,D008,TRV41139,Solo,Cleanliness,4.5,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0366,D026,TRV77249,Business,Attractions,4.7,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0367,D005,TRV91893,Friends,Value for money,4.4,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0368,D023,TRV64569,Family,Attractions,4.8,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0369,D021,TRV40841,Family,Food,4.5,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0370,D005,TRV93458,Solo,Hospitality,4.0,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0371,D015,TRV64746,Couple,Accessibility,4.2,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0372,D010,TRV88025,Business,Hospitality,4.0,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0373,D006,TRV48287,Friends,Accessibility,3.6,Mixed,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0374,D033,TRV14184,Family,Cleanliness,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0375,D006,TRV95221,Solo,Food,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0376,D015,TRV21651,Friends,Accessibility,4.4,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0377,D042,TRV41037,Family,Food,3.8,Mixed,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0378,D008,TRV16268,Solo,Crowd levels,3.9,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0379,D026,TRV23048,Friends,Cleanliness,4.2,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0380,D004,TRV91855,Solo,Crowd levels,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0381,D031,TRV54413,Couple,Attractions,4.4,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0382,D020,TRV28899,Couple,Attractions,3.8,Mixed,May,Synthetic review metadata for model development; not real visitor feedback
+R0383,D010,TRV16465,Solo,Food,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0384,D045,TRV89321,Business,Value for money,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0385,D033,TRV17261,Solo,Cleanliness,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0386,D001,TRV86201,Family,Crowd levels,3.7,Mixed,May,Synthetic review metadata for model development; not real visitor feedback
+R0387,D006,TRV26231,Couple,Transport,3.7,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0388,D039,TRV37121,Family,Value for money,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0389,D003,TRV54576,Family,Cleanliness,4.3,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0390,D028,TRV99608,Solo,Cleanliness,4.5,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0391,D025,TRV13870,Couple,Value for money,3.6,Mixed,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0392,D012,TRV96710,Solo,Transport,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0393,D041,TRV29952,Family,Transport,4.1,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0394,D041,TRV32859,Business,Food,4.8,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0395,D032,TRV69662,Friends,Accessibility,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0396,D023,TRV79483,Friends,Cleanliness,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0397,D037,TRV21161,Friends,Transport,4.8,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0398,D039,TRV13754,Business,Accessibility,4.6,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0399,D024,TRV77814,Friends,Accessibility,4.4,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0400,D022,TRV69467,Couple,Transport,4.7,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0401,D016,TRV43004,Family,Accessibility,3.2,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0402,D031,TRV54178,Family,Crowd levels,4.3,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0403,D015,TRV86468,Couple,Accessibility,4.7,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0404,D018,TRV53730,Business,Crowd levels,3.8,Mixed,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0405,D034,TRV24539,Couple,Attractions,4.1,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0406,D036,TRV76347,Friends,Hospitality,4.9,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0407,D040,TRV26290,Family,Crowd levels,4.8,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0408,D019,TRV18722,Solo,Hospitality,4.8,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0409,D020,TRV68428,Solo,Cleanliness,3.7,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0410,D021,TRV40130,Couple,Transport,3.9,Mixed,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0411,D005,TRV37868,Business,Accessibility,4.7,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0412,D025,TRV23761,Solo,Crowd levels,3.9,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0413,D022,TRV19085,Family,Hospitality,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0414,D009,TRV28027,Couple,Cleanliness,4.8,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0415,D007,TRV65961,Family,Accessibility,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0416,D014,TRV49531,Family,Food,4.5,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0417,D015,TRV91666,Business,Crowd levels,4.6,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0418,D033,TRV54042,Family,Transport,4.8,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0419,D028,TRV84495,Friends,Value for money,4.2,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0420,D035,TRV88107,Family,Transport,4.8,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0421,D044,TRV38618,Friends,Accessibility,3.9,Mixed,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0422,D036,TRV46412,Couple,Food,4.6,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0423,D028,TRV23730,Business,Food,4.8,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0424,D036,TRV67413,Friends,Hospitality,4.8,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0425,D003,TRV48468,Solo,Value for money,4.4,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0426,D001,TRV17093,Business,Hospitality,4.8,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0427,D008,TRV81612,Solo,Value for money,4.5,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0428,D002,TRV56041,Family,Food,4.6,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0429,D003,TRV12811,Friends,Food,4.1,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0430,D019,TRV52456,Family,Crowd levels,4.9,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0431,D003,TRV10569,Solo,Attractions,4.7,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0432,D021,TRV69849,Family,Crowd levels,4.2,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0433,D024,TRV87399,Solo,Crowd levels,4.4,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0434,D012,TRV99016,Family,Food,4.4,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0435,D029,TRV51358,Couple,Crowd levels,3.8,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0436,D045,TRV74280,Friends,Cleanliness,4.4,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0437,D016,TRV65057,Business,Crowd levels,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0438,D041,TRV79486,Solo,Accessibility,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0439,D016,TRV53587,Business,Hospitality,4.2,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0440,D005,TRV25012,Solo,Accessibility,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0441,D011,TRV17269,Business,Value for money,3.3,Mixed,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0442,D038,TRV99269,Family,Accessibility,4.9,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0443,D005,TRV89614,Business,Attractions,4.0,Mixed,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0444,D010,TRV86265,Solo,Attractions,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0445,D002,TRV77155,Couple,Cleanliness,4.6,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0446,D003,TRV77012,Couple,Hospitality,4.1,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0447,D011,TRV42101,Couple,Attractions,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0448,D026,TRV17433,Friends,Transport,4.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0449,D009,TRV97829,Family,Cleanliness,4.8,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0450,D001,TRV54931,Solo,Hospitality,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0451,D026,TRV88546,Business,Cleanliness,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0452,D026,TRV77042,Business,Crowd levels,4.5,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0453,D022,TRV75907,Friends,Attractions,4.8,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0454,D008,TRV82620,Business,Food,4.5,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0455,D029,TRV68976,Business,Hospitality,4.4,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0456,D022,TRV57561,Friends,Food,4.8,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0457,D021,TRV86903,Business,Cleanliness,4.3,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0458,D037,TRV35244,Solo,Cleanliness,4.2,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0459,D021,TRV57767,Friends,Attractions,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0460,D002,TRV55192,Business,Accessibility,3.7,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0461,D027,TRV96324,Family,Transport,4.4,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0462,D037,TRV73586,Family,Transport,4.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0463,D023,TRV83394,Solo,Hospitality,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0464,D045,TRV21472,Business,Crowd levels,4.1,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0465,D005,TRV29044,Family,Food,4.8,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0466,D039,TRV62875,Friends,Accessibility,4.1,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0467,D044,TRV41982,Friends,Cleanliness,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0468,D041,TRV91364,Business,Accessibility,4.9,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0469,D027,TRV99484,Solo,Attractions,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0470,D003,TRV78600,Family,Value for money,3.8,Mixed,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0471,D019,TRV46266,Solo,Value for money,3.2,Mixed,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0472,D024,TRV83799,Family,Transport,3.9,Mixed,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0473,D009,TRV99756,Friends,Attractions,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0474,D006,TRV26164,Couple,Hospitality,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0475,D001,TRV66469,Business,Hospitality,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0476,D012,TRV50000,Friends,Food,4.4,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0477,D037,TRV80906,Friends,Food,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0478,D038,TRV13720,Friends,Crowd levels,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0479,D037,TRV28139,Couple,Attractions,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0480,D034,TRV30746,Business,Accessibility,4.4,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0481,D030,TRV94573,Business,Food,4.1,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0482,D038,TRV33280,Solo,Accessibility,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0483,D036,TRV56013,Business,Cleanliness,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0484,D006,TRV17549,Couple,Value for money,3.7,Mixed,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0485,D016,TRV95466,Family,Accessibility,4.6,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0486,D024,TRV60135,Solo,Accessibility,4.7,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0487,D032,TRV69035,Family,Accessibility,4.3,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0488,D032,TRV56452,Couple,Crowd levels,4.1,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0489,D029,TRV76751,Friends,Value for money,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0490,D030,TRV99504,Friends,Value for money,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0491,D018,TRV52779,Family,Cleanliness,3.9,Mixed,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0492,D020,TRV89150,Solo,Food,4.8,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0493,D004,TRV24906,Couple,Cleanliness,4.0,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0494,D033,TRV75305,Business,Cleanliness,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0495,D044,TRV56979,Couple,Cleanliness,4.3,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0496,D022,TRV56009,Business,Value for money,3.0,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0497,D024,TRV23881,Solo,Value for money,5.0,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0498,D010,TRV33763,Family,Cleanliness,4.6,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0499,D003,TRV42340,Friends,Cleanliness,3.9,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0500,D035,TRV86296,Friends,Crowd levels,4.9,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0501,D036,TRV77193,Family,Transport,4.6,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0502,D022,TRV59547,Business,Food,4.2,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0503,D017,TRV88751,Family,Transport,4.8,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0504,D003,TRV30392,Solo,Crowd levels,3.0,Negative,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0505,D043,TRV79770,Business,Attractions,4.9,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0506,D001,TRV35890,Couple,Crowd levels,4.8,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0507,D024,TRV65222,Couple,Value for money,5.0,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0508,D018,TRV61202,Solo,Cleanliness,3.3,Mixed,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0509,D013,TRV12684,Business,Accessibility,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0510,D038,TRV77155,Family,Attractions,3.4,Mixed,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0511,D037,TRV84585,Couple,Transport,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0512,D014,TRV34767,Couple,Cleanliness,4.3,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0513,D031,TRV92077,Business,Food,3.4,Mixed,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0514,D018,TRV35623,Family,Crowd levels,4.0,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0515,D006,TRV85800,Friends,Crowd levels,2.9,Negative,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0516,D030,TRV31204,Couple,Crowd levels,4.6,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0517,D031,TRV62565,Friends,Hospitality,4.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0518,D019,TRV42243,Couple,Cleanliness,4.1,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0519,D030,TRV25742,Family,Cleanliness,4.9,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0520,D030,TRV90599,Couple,Attractions,3.3,Mixed,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0521,D042,TRV35075,Solo,Attractions,4.5,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0522,D023,TRV43227,Family,Accessibility,4.2,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0523,D030,TRV84563,Family,Food,3.3,Mixed,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0524,D029,TRV74112,Couple,Food,4.3,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0525,D028,TRV35217,Solo,Attractions,4.7,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0526,D013,TRV99802,Family,Hospitality,4.5,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0527,D010,TRV99650,Solo,Transport,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0528,D017,TRV12151,Family,Cleanliness,3.9,Mixed,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0529,D005,TRV79349,Friends,Food,4.5,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0530,D028,TRV10714,Solo,Food,3.6,Mixed,May,Synthetic review metadata for model development; not real visitor feedback
+R0531,D036,TRV47048,Couple,Hospitality,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0532,D015,TRV80025,Family,Hospitality,4.1,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0533,D044,TRV20981,Couple,Transport,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0534,D020,TRV65550,Friends,Accessibility,4.1,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0535,D034,TRV17629,Business,Hospitality,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0536,D039,TRV12742,Family,Attractions,5.0,Positive,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0537,D044,TRV71324,Business,Value for money,3.8,Mixed,Sep,Synthetic review metadata for model development; not real visitor feedback
+R0538,D035,TRV65028,Friends,Hospitality,3.7,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0539,D023,TRV55283,Solo,Crowd levels,3.5,Mixed,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0540,D039,TRV19006,Couple,Accessibility,4.7,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0541,D009,TRV12666,Friends,Food,5.0,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0542,D016,TRV73454,Business,Cleanliness,4.7,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0543,D006,TRV75313,Couple,Attractions,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0544,D031,TRV52598,Friends,Transport,4.7,Positive,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0545,D007,TRV77148,Family,Crowd levels,4.1,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0546,D002,TRV68260,Business,Accessibility,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0547,D001,TRV34681,Solo,Cleanliness,4.4,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0548,D030,TRV29066,Solo,Crowd levels,4.7,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0549,D042,TRV61828,Solo,Accessibility,5.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0550,D008,TRV49332,Business,Hospitality,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0551,D014,TRV83922,Business,Food,5.0,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0552,D004,TRV69642,Friends,Accessibility,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0553,D034,TRV98312,Family,Hospitality,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0554,D023,TRV16530,Friends,Cleanliness,4.9,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0555,D039,TRV31190,Business,Crowd levels,5.0,Positive,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0556,D010,TRV21918,Business,Hospitality,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0557,D010,TRV26363,Solo,Food,4.1,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0558,D029,TRV67917,Business,Transport,4.3,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0559,D017,TRV72992,Business,Hospitality,3.6,Mixed,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0560,D010,TRV19495,Business,Cleanliness,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0561,D020,TRV37327,Friends,Food,3.9,Mixed,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0562,D015,TRV62399,Solo,Food,4.2,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0563,D026,TRV50193,Couple,Cleanliness,4.6,Positive,Aug,Synthetic review metadata for model development; not real visitor feedback
+R0564,D043,TRV92937,Business,Value for money,4.6,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0565,D029,TRV66055,Business,Transport,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0566,D009,TRV42920,Couple,Cleanliness,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0567,D029,TRV39336,Friends,Crowd levels,4.4,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0568,D003,TRV15944,Friends,Cleanliness,5.0,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0569,D045,TRV29883,Solo,Attractions,3.7,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0570,D022,TRV41462,Couple,Value for money,4.1,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0571,D032,TRV92654,Friends,Transport,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0572,D021,TRV59540,Business,Food,4.0,Mixed,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0573,D031,TRV21200,Friends,Hospitality,4.5,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0574,D040,TRV99417,Family,Food,4.1,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0575,D014,TRV71750,Family,Food,4.4,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0576,D004,TRV19388,Family,Crowd levels,4.9,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0577,D043,TRV40630,Family,Transport,5.0,Positive,Dec,Synthetic review metadata for model development; not real visitor feedback
+R0578,D002,TRV13260,Friends,Crowd levels,4.5,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0579,D002,TRV20022,Friends,Attractions,4.7,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0580,D040,TRV94529,Solo,Transport,4.0,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0581,D016,TRV76342,Couple,Food,4.7,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0582,D039,TRV10469,Family,Crowd levels,4.8,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0583,D020,TRV75430,Family,Food,5.0,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0584,D031,TRV25144,Family,Cleanliness,4.8,Positive,Jul,Synthetic review metadata for model development; not real visitor feedback
+R0585,D040,TRV79814,Business,Food,4.9,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0586,D016,TRV85836,Couple,Hospitality,4.2,Positive,Feb,Synthetic review metadata for model development; not real visitor feedback
+R0587,D023,TRV48510,Solo,Transport,4.4,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0588,D036,TRV33623,Friends,Food,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0589,D020,TRV61023,Business,Transport,5.0,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0590,D027,TRV41155,Solo,Food,4.5,Positive,Jun,Synthetic review metadata for model development; not real visitor feedback
+R0591,D009,TRV58875,Business,Value for money,4.7,Positive,Oct,Synthetic review metadata for model development; not real visitor feedback
+R0592,D004,TRV73912,Business,Transport,4.0,Mixed,Apr,Synthetic review metadata for model development; not real visitor feedback
+R0593,D003,TRV64465,Solo,Transport,4.2,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0594,D042,TRV67424,Couple,Accessibility,5.0,Positive,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0595,D018,TRV77134,Solo,Attractions,4.7,Positive,May,Synthetic review metadata for model development; not real visitor feedback
+R0596,D006,TRV62991,Couple,Attractions,4.4,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0597,D021,TRV80121,Family,Attractions,4.2,Positive,Mar,Synthetic review metadata for model development; not real visitor feedback
+R0598,D002,TRV62428,Friends,Food,3.9,Mixed,Nov,Synthetic review metadata for model development; not real visitor feedback
+R0599,D042,TRV19972,Couple,Value for money,3.8,Mixed,Jan,Synthetic review metadata for model development; not real visitor feedback
+R0600,D017,TRV83320,Business,Cleanliness,2.6,Negative,Jul,Synthetic review metadata for model development; not real visitor feedback

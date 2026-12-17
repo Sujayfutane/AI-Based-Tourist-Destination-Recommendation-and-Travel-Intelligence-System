@@ -1,0 +1,51 @@
+activity_id,destination_id,activity_name,activity_category,estimated_cost_inr,estimated_duration_hours,suitable_for
+ACT001,D001,Taj Mahal Guided Tour,Heritage,500,2.0,Culture Enthusiasts
+ACT002,D001,Photography Tour,Photography,300,1.5,Couples
+ACT003,D001,Agra Fort Visit,Historical,400,2.0,Families
+ACT004,D001,Local Mughlai Food Tour,Food,800,3.0,Food Lovers
+ACT005,D002,Amber Fort Exploration,Historical,500,3.0,History Lovers
+ACT006,D002,Jaipur City Palace Tour,Cultural,400,2.0,Families
+ACT007,D002,Hot Air Balloon Ride,Adventure,12000,2.0,Adventure Seekers
+ACT008,D002,Traditional Rajasthani Food Tour,Food,1000,3.0,Food Lovers
+ACT009,D003,Ganga River Boat Ride,Water Activity,500,1.5,Couples
+ACT010,D003,Ganga Aarti Experience,Spiritual,200,1.0,All Travellers
+ACT011,D004,Beach Water Sports,Adventure,2000,3.0,Adventure Seekers
+ACT012,D004,Scuba Diving,Water Activity,3500,2.0,Adventure Seekers
+ACT013,D004,Goa Heritage Walk,Cultural,500,2.0,History Lovers
+ACT014,D004,Sunset Cruise,Leisure,1500,2.0,Couples
+ACT015,D005,Paragliding,Adventure,3000,2.0,Adventure Seekers
+ACT016,D005,Solang Valley Exploration,Nature,500,3.0,Families
+ACT017,D005,Rohtang Pass Excursion,Nature,2500,5.0,Nature Lovers
+ACT018,D005,River Rafting,Adventure,1500,2.0,Adventure Seekers
+ACT019,D007,Lake Pangong Excursion,Nature,2000,5.0,Nature Lovers
+ACT020,D007,Mountain Biking,Adventure,2500,3.0,Adventure Seekers
+ACT021,D009,City Palace Visit,Historical,400,2.0,History Lovers
+ACT022,D009,Lake Pichola Boat Ride,Water Activity,500,1.0,Couples
+ACT023,D011,River Rafting,Adventure,1500,2.0,Adventure Seekers
+ACT024,D011,Bungee Jumping,Adventure,3500,1.0,Adventure Seekers
+ACT025,D012,Tea Plantation Tour,Nature,500,2.0,Nature Lovers
+ACT026,D012,Elephant Safari,Wildlife,1500,2.0,Wildlife Enthusiasts
+ACT027,D017,Hampi Heritage Cycling Tour,Adventure,800,3.0,Adventure Seekers
+ACT028,D017,Ancient Temple Exploration,Historical,300,2.0,History Lovers
+ACT029,D020,Gateway of India Visit,Sightseeing,200,1.0,All Travellers
+ACT030,D020,Marine Drive Evening Walk,Leisure,0,1.5,Couples
+ACT031,D024,Darjeeling Toy Train Ride,Heritage,1200,2.0,Families
+ACT032,D024,Tiger Hill Sunrise Visit,Nature,500,2.0,Nature Lovers
+ACT033,D028,Scuba Diving,Water Activity,4000,2.0,Adventure Seekers
+ACT034,D028,Snorkelling,Adventure,2500,2.0,Adventure Seekers
+ACT035,D031,Eiffel Tower Visit,Sightseeing,2500,2.0,All Travellers
+ACT036,D031,Louvre Museum Tour,Art and Culture,2000,3.0,Art Lovers
+ACT037,D032,Mount Fuji Day Trip,Nature,5000,8.0,Nature Lovers
+ACT038,D032,Tokyo Food Exploration,Food,2000,3.0,Food Lovers
+ACT039,D033,Bali Beach Surfing,Adventure,2500,2.0,Adventure Seekers
+ACT040,D033,Bali Temple Tour,Cultural,1500,3.0,Culture Enthusiasts
+ACT041,D034,Desert Safari,Adventure,4500,5.0,Adventure Seekers
+ACT042,D034,Burj Khalifa Observation Deck,Sightseeing,3500,2.0,All Travellers
+ACT043,D035,Gardens by the Bay Visit,Nature,1800,2.0,Families
+ACT044,D036,London Eye Experience,Sightseeing,4000,1.0,Couples
+ACT045,D037,Colosseum Guided Tour,Historical,2500,2.0,History Lovers
+ACT046,D038,Statue of Liberty Tour,Sightseeing,3000,3.0,All Travellers
+ACT047,D039,Bosphorus Cruise,Water Activity,1800,2.0,Couples
+ACT048,D040,Street Food Tour,Food,1200,3.0,Food Lovers
+ACT049,D041,Everest Mountain Flight,Adventure,15000,1.0,Adventure Seekers
+ACT050,D043,Sydney Harbour Cruise,Water Activity,4500,2.0,Couples

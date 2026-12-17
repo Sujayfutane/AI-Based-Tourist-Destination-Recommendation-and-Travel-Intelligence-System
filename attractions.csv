@@ -1,0 +1,136 @@
+attraction_id,destination_id,attraction_name,attraction_category,suggested_visit_priority_1_5,estimated_visit_hours,entry_cost_level,suggested_visit_duration,data_note
+D001A01,D001,Taj Mahal,Heritage,1,2.5,High,2-3 hours,Curated landmark list; verify opening details before travel
+D001A02,D001,Agra Fort,Nature,4,3.4,Free,1-2 hours,Curated landmark list; verify opening details before travel
+D001A03,D001,Mehtab Bagh,Culture,3,3.7,High,Half day,Curated landmark list; verify opening details before travel
+D002A01,D002,Amber Fort,Heritage,4,1.4,High,2-3 hours,Curated landmark list; verify opening details before travel
+D002A02,D002,Hawa Mahal,Nature,3,4.2,Low,Full day,Curated landmark list; verify opening details before travel
+D002A03,D002,City Palace Jaipur,Culture,3,3.9,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D003A01,D003,Dashashwamedh Ghat,Heritage,2,2.9,Free,Full day,Curated landmark list; verify opening details before travel
+D003A02,D003,Kashi Vishwanath Temple,Nature,1,3.9,Low,Half day,Curated landmark list; verify opening details before travel
+D003A03,D003,Sarnath,Culture,1,2.2,High,1-2 hours,Curated landmark list; verify opening details before travel
+D004A01,D004,City Palace Udaipur,Heritage,4,4.1,Moderate,Full day,Curated landmark list; verify opening details before travel
+D004A02,D004,Lake Pichola,Nature,4,2.6,Free,2-3 hours,Curated landmark list; verify opening details before travel
+D004A03,D004,Jag Mandir,Culture,1,1.5,Moderate,Half day,Curated landmark list; verify opening details before travel
+D005A01,D005,Jaisalmer Fort,Heritage,4,4.4,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D005A02,D005,Sam Sand Dunes,Nature,2,2.3,Free,2-3 hours,Curated landmark list; verify opening details before travel
+D005A03,D005,Patwon Ki Haveli,Culture,4,1.5,Free,Half day,Curated landmark list; verify opening details before travel
+D006A01,D006,Gateway of India,Heritage,2,1.8,Moderate,Half day,Curated landmark list; verify opening details before travel
+D006A02,D006,Elephanta Caves,Nature,4,3.9,Low,Half day,Curated landmark list; verify opening details before travel
+D006A03,D006,Chhatrapati Shivaji Maharaj Terminus,Culture,3,2.1,High,Full day,Curated landmark list; verify opening details before travel
+D007A01,D007,Shaniwar Wada,Heritage,2,2.4,High,Full day,Curated landmark list; verify opening details before travel
+D007A02,D007,Aga Khan Palace,Nature,2,3.4,Moderate,1-2 hours,Curated landmark list; verify opening details before travel
+D007A03,D007,Sinhagad Fort,Culture,4,1.0,Free,Full day,Curated landmark list; verify opening details before travel
+D008A01,D008,Baga Beach,Heritage,4,3.3,Low,Half day,Curated landmark list; verify opening details before travel
+D008A02,D008,Basilica of Bom Jesus,Nature,2,2.6,High,Half day,Curated landmark list; verify opening details before travel
+D008A03,D008,Dudhsagar Falls,Culture,3,1.5,Free,1-2 hours,Curated landmark list; verify opening details before travel
+D009A01,D009,Alappuzha Backwaters,Heritage,2,2.6,Moderate,Full day,Curated landmark list; verify opening details before travel
+D009A02,D009,Marari Beach,Nature,3,3.7,Moderate,Half day,Curated landmark list; verify opening details before travel
+D009A03,D009,Pathiramanal Island,Culture,3,3.0,Moderate,Full day,Curated landmark list; verify opening details before travel
+D010A01,D010,Eravikulam National Park,Heritage,2,1.1,Low,2-3 hours,Curated landmark list; verify opening details before travel
+D010A02,D010,Mattupetty Dam,Nature,4,2.4,Free,Full day,Curated landmark list; verify opening details before travel
+D010A03,D010,Tea Museum,Culture,4,1.8,High,1-2 hours,Curated landmark list; verify opening details before travel
+D011A01,D011,Fort Kochi,Heritage,4,2.0,Low,2-3 hours,Curated landmark list; verify opening details before travel
+D011A02,D011,Mattancherry Palace,Nature,3,2.9,Moderate,Full day,Curated landmark list; verify opening details before travel
+D011A03,D011,Chinese Fishing Nets,Culture,4,2.4,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D012A01,D012,Mysore Palace,Heritage,4,1.6,Low,1-2 hours,Curated landmark list; verify opening details before travel
+D012A02,D012,Chamundi Hill,Nature,1,3.5,Free,Half day,Curated landmark list; verify opening details before travel
+D012A03,D012,Brindavan Gardens,Culture,2,1.6,High,Half day,Curated landmark list; verify opening details before travel
+D013A01,D013,Virupaksha Temple,Heritage,4,3.4,Free,2-3 hours,Curated landmark list; verify opening details before travel
+D013A02,D013,Vittala Temple,Nature,2,2.3,Free,2-3 hours,Curated landmark list; verify opening details before travel
+D013A03,D013,Hemakuta Hill,Culture,3,2.3,Moderate,Full day,Curated landmark list; verify opening details before travel
+D014A01,D014,Lalbagh Botanical Garden,Heritage,1,1.4,Low,Full day,Curated landmark list; verify opening details before travel
+D014A02,D014,Bangalore Palace,Nature,2,3.4,High,2-3 hours,Curated landmark list; verify opening details before travel
+D014A03,D014,Cubbon Park,Culture,2,4.4,Low,Full day,Curated landmark list; verify opening details before travel
+D015A01,D015,Nilgiri Mountain Railway,Heritage,2,2.6,Moderate,Half day,Curated landmark list; verify opening details before travel
+D015A02,D015,Ooty Lake,Nature,2,1.3,Low,Full day,Curated landmark list; verify opening details before travel
+D015A03,D015,Government Botanical Garden,Culture,1,1.7,Low,Half day,Curated landmark list; verify opening details before travel
+D016A01,D016,Kodaikanal Lake,Heritage,2,3.0,Moderate,1-2 hours,Curated landmark list; verify opening details before travel
+D016A02,D016,Coaker's Walk,Nature,2,3.7,High,2-3 hours,Curated landmark list; verify opening details before travel
+D016A03,D016,Pillar Rocks,Culture,3,2.5,Low,Half day,Curated landmark list; verify opening details before travel
+D017A01,D017,Triveni Ghat,Heritage,1,3.3,Moderate,Half day,Curated landmark list; verify opening details before travel
+D017A02,D017,Lakshman Jhula area,Nature,1,2.5,High,1-2 hours,Curated landmark list; verify opening details before travel
+D017A03,D017,Neer Garh Waterfall,Culture,1,2.2,Low,Half day,Curated landmark list; verify opening details before travel
+D018A01,D018,Naini Lake,Heritage,1,1.4,Free,Half day,Curated landmark list; verify opening details before travel
+D018A02,D018,Snow View Point,Nature,4,4.2,Free,Full day,Curated landmark list; verify opening details before travel
+D018A03,D018,Naina Devi Temple,Culture,3,2.2,Moderate,Half day,Curated landmark list; verify opening details before travel
+D019A01,D019,The Ridge,Heritage,2,4.4,Free,2-3 hours,Curated landmark list; verify opening details before travel
+D019A02,D019,Jakhoo Temple,Nature,2,3.7,Free,1-2 hours,Curated landmark list; verify opening details before travel
+D019A03,D019,Kalka-Shimla Railway,Culture,2,2.7,Low,2-3 hours,Curated landmark list; verify opening details before travel
+D020A01,D020,Solang Valley,Heritage,4,3.0,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D020A02,D020,Hadimba Temple,Nature,4,2.2,Low,Half day,Curated landmark list; verify opening details before travel
+D020A03,D020,Old Manali,Culture,3,2.5,Low,1-2 hours,Curated landmark list; verify opening details before travel
+D021A01,D021,Dal Lake,Heritage,2,4.1,High,Half day,Curated landmark list; verify opening details before travel
+D021A02,D021,Mughal Gardens,Nature,1,2.9,Low,1-2 hours,Curated landmark list; verify opening details before travel
+D021A03,D021,Shankaracharya Temple,Culture,3,2.0,Moderate,1-2 hours,Curated landmark list; verify opening details before travel
+D022A01,D022,Pangong Lake,Heritage,3,3.5,High,Full day,Curated landmark list; verify opening details before travel
+D022A02,D022,Thiksey Monastery,Nature,2,4.2,Free,Full day,Curated landmark list; verify opening details before travel
+D022A03,D022,Leh Palace,Culture,1,1.1,Free,Half day,Curated landmark list; verify opening details before travel
+D023A01,D023,Golden Temple,Heritage,3,3.9,Low,2-3 hours,Curated landmark list; verify opening details before travel
+D023A02,D023,Jallianwala Bagh,Nature,4,2.1,Free,Full day,Curated landmark list; verify opening details before travel
+D023A03,D023,Partition Museum,Culture,3,2.8,Low,Full day,Curated landmark list; verify opening details before travel
+D024A01,D024,Red Fort,Heritage,2,4.3,Free,1-2 hours,Curated landmark list; verify opening details before travel
+D024A02,D024,Qutub Minar,Nature,3,2.5,Free,Full day,Curated landmark list; verify opening details before travel
+D024A03,D024,Humayun's Tomb,Culture,4,4.1,Free,Half day,Curated landmark list; verify opening details before travel
+D025A01,D025,Victoria Memorial,Heritage,4,4.1,High,1-2 hours,Curated landmark list; verify opening details before travel
+D025A02,D025,Howrah Bridge,Nature,3,2.1,Free,Full day,Curated landmark list; verify opening details before travel
+D025A03,D025,Indian Museum,Culture,2,2.3,Moderate,Full day,Curated landmark list; verify opening details before travel
+D026A01,D026,Tiger Hill,Heritage,1,3.6,Low,2-3 hours,Curated landmark list; verify opening details before travel
+D026A02,D026,Batasia Loop,Nature,1,1.8,High,1-2 hours,Curated landmark list; verify opening details before travel
+D026A03,D026,Himalayan Mountaineering Institute,Culture,1,3.9,High,1-2 hours,Curated landmark list; verify opening details before travel
+D027A01,D027,Tsomgo Lake,Heritage,3,3.1,Free,Half day,Curated landmark list; verify opening details before travel
+D027A02,D027,Rumtek Monastery,Nature,4,1.7,Low,2-3 hours,Curated landmark list; verify opening details before travel
+D027A03,D027,Nathula Pass,Culture,4,4.4,High,2-3 hours,Curated landmark list; verify opening details before travel
+D028A01,D028,Elephant Falls,Heritage,3,1.5,High,1-2 hours,Curated landmark list; verify opening details before travel
+D028A02,D028,Shillong Peak,Nature,1,1.5,Free,1-2 hours,Curated landmark list; verify opening details before travel
+D028A03,D028,Umiam Lake,Culture,3,1.4,Low,Half day,Curated landmark list; verify opening details before travel
+D029A01,D029,Kaziranga National Park,Heritage,4,3.0,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D029A02,D029,Orchid and Biodiversity Park,Nature,1,3.8,Free,Half day,Curated landmark list; verify opening details before travel
+D029A03,D029,Kakochang Waterfalls,Culture,1,1.5,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D030A01,D030,Radhanagar Beach,Heritage,1,4.2,Free,2-3 hours,Curated landmark list; verify opening details before travel
+D030A02,D030,Cellular Jail,Nature,4,2.7,Low,Half day,Curated landmark list; verify opening details before travel
+D030A03,D030,Elephant Beach,Culture,3,4.3,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D031A01,D031,Gardens by the Bay,Heritage,4,1.1,High,Half day,Curated landmark list; verify opening details before travel
+D031A02,D031,Marina Bay Sands SkyPark,Nature,3,3.2,High,1-2 hours,Curated landmark list; verify opening details before travel
+D031A03,D031,Sentosa Island,Culture,3,2.5,Free,1-2 hours,Curated landmark list; verify opening details before travel
+D032A01,D032,Grand Palace,Heritage,4,3.1,Free,Full day,Curated landmark list; verify opening details before travel
+D032A02,D032,Wat Arun,Nature,3,2.6,High,Half day,Curated landmark list; verify opening details before travel
+D032A03,D032,Chatuchak Market,Culture,4,1.1,Moderate,1-2 hours,Curated landmark list; verify opening details before travel
+D033A01,D033,Uluwatu Temple,Heritage,2,3.8,High,2-3 hours,Curated landmark list; verify opening details before travel
+D033A02,D033,Tegallalang Rice Terraces,Nature,1,2.9,High,Half day,Curated landmark list; verify opening details before travel
+D033A03,D033,Ubud Monkey Forest,Culture,4,3.1,High,2-3 hours,Curated landmark list; verify opening details before travel
+D034A01,D034,Senso-ji,Heritage,2,2.3,High,2-3 hours,Curated landmark list; verify opening details before travel
+D034A02,D034,Tokyo Skytree,Nature,1,4.0,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D034A03,D034,Meiji Jingu,Culture,2,1.9,Low,1-2 hours,Curated landmark list; verify opening details before travel
+D035A01,D035,Burj Khalifa,Heritage,4,3.9,Moderate,Full day,Curated landmark list; verify opening details before travel
+D035A02,D035,Dubai Mall,Nature,1,1.2,Low,Half day,Curated landmark list; verify opening details before travel
+D035A03,D035,Museum of the Future,Culture,2,3.9,Free,2-3 hours,Curated landmark list; verify opening details before travel
+D036A01,D036,Eiffel Tower,Heritage,2,1.5,High,Full day,Curated landmark list; verify opening details before travel
+D036A02,D036,Louvre Museum,Nature,3,2.0,Free,Half day,Curated landmark list; verify opening details before travel
+D036A03,D036,Notre-Dame area,Culture,1,1.4,Moderate,1-2 hours,Curated landmark list; verify opening details before travel
+D037A01,D037,Colosseum,Heritage,3,1.6,Free,Full day,Curated landmark list; verify opening details before travel
+D037A02,D037,Roman Forum,Nature,1,3.1,Moderate,Half day,Curated landmark list; verify opening details before travel
+D037A03,D037,Pantheon,Culture,4,2.1,Low,Full day,Curated landmark list; verify opening details before travel
+D038A01,D038,Tower of London,Heritage,3,4.1,High,Full day,Curated landmark list; verify opening details before travel
+D038A02,D038,British Museum,Nature,3,1.6,Free,Full day,Curated landmark list; verify opening details before travel
+D038A03,D038,Buckingham Palace,Culture,1,1.9,Moderate,Half day,Curated landmark list; verify opening details before travel
+D039A01,D039,Sagrada Família,Heritage,4,1.2,Low,1-2 hours,Curated landmark list; verify opening details before travel
+D039A02,D039,Park Güell,Nature,2,2.8,High,1-2 hours,Curated landmark list; verify opening details before travel
+D039A03,D039,Gothic Quarter,Culture,1,1.2,High,2-3 hours,Curated landmark list; verify opening details before travel
+D040A01,D040,Hagia Sophia,Heritage,4,1.3,High,Full day,Curated landmark list; verify opening details before travel
+D040A02,D040,Topkapi Palace,Nature,4,4.4,High,2-3 hours,Curated landmark list; verify opening details before travel
+D040A03,D040,Grand Bazaar,Culture,4,3.7,Moderate,Half day,Curated landmark list; verify opening details before travel
+D041A01,D041,Central Park,Heritage,3,1.5,High,Full day,Curated landmark list; verify opening details before travel
+D041A02,D041,Statue of Liberty,Nature,3,2.8,High,Full day,Curated landmark list; verify opening details before travel
+D041A03,D041,Metropolitan Museum of Art,Culture,4,2.3,Low,Half day,Curated landmark list; verify opening details before travel
+D042A01,D042,Stanley Park,Heritage,3,1.9,Free,1-2 hours,Curated landmark list; verify opening details before travel
+D042A02,D042,Capilano Suspension Bridge,Nature,2,2.5,Low,Half day,Curated landmark list; verify opening details before travel
+D042A03,D042,Granville Island,Culture,1,2.3,Moderate,2-3 hours,Curated landmark list; verify opening details before travel
+D043A01,D043,Table Mountain,Heritage,3,2.3,Low,1-2 hours,Curated landmark list; verify opening details before travel
+D043A02,D043,Robben Island,Nature,3,2.0,High,Full day,Curated landmark list; verify opening details before travel
+D043A03,D043,Kirstenbosch Botanical Garden,Culture,3,2.7,High,Full day,Curated landmark list; verify opening details before travel
+D044A01,D044,Giza Pyramids,Heritage,2,2.9,High,Full day,Curated landmark list; verify opening details before travel
+D044A02,D044,Egyptian Museum,Nature,2,3.8,Moderate,Half day,Curated landmark list; verify opening details before travel
+D044A03,D044,Khan el-Khalili,Culture,3,3.2,Free,2-3 hours,Curated landmark list; verify opening details before travel
+D045A01,D045,Sydney Opera House,Heritage,1,1.7,Moderate,Half day,Curated landmark list; verify opening details before travel
+D045A02,D045,Sydney Harbour Bridge,Nature,3,4.0,High,1-2 hours,Curated landmark list; verify opening details before travel
+D045A03,D045,Bondi Beach,Culture,4,1.3,Moderate,Half day,Curated landmark list; verify opening details before travel
